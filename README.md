@@ -20,6 +20,11 @@ them into a mail client. Open the file, and the messages show in a Gmail-like la
 
 ![An HTML email rendered in the sandboxed view](docs/screenshot-html.png)
 
+## Download
+
+Signed and notarized macOS builds are on the [Releases page](https://github.com/iamMikeLe/mbox-viewer/releases/latest):
+`Mbox-Viewer-0.1.0-arm64.dmg` for Apple Silicon, `Mbox-Viewer-0.1.0-x64.dmg` for Intel.
+
 ## Try it
 
 You need Node.js and npm.
@@ -38,7 +43,8 @@ npm run build:mac   # macOS .dmg (arm64 and x64)
 npm run build:win   # Windows installer (x64)
 ```
 
-The installers are written to `release/`.
+The installers are written to `release/`. macOS builds are signed with the Developer ID in `package.json` and notarized; set
+`APPLE_KEYCHAIN_PROFILE` to a `notarytool` keychain profile first.
 
 ## How it works
 
@@ -55,3 +61,7 @@ Parsing and file access stay in the main process; the UI only receives the data 
 ## Tech stack
 
 Electron, React 19, TypeScript, Vite, Mantine, mailparser, electron-builder.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
