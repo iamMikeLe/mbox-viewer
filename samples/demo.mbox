@@ -1,0 +1,187 @@
+From anna@example.com Mon Mar 02 09:15:00 2026
+X-Gmail-Labels: Inbox,Important,Work
+From: Anna Novak <anna@example.com>
+To: me@example.com
+Subject: Project kickoff on Monday
+Date: Mon, 02 Mar 2026 09:15:00 +0000
+Message-ID: <demo0@example.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Hi,
+
+let's meet on Monday at 10:00 to go through the scope and the first milestones.
+
+Anna
+
+From ci@example.com Mon Mar 02 11:40:00 2026
+X-Gmail-Labels: Inbox,Updates
+From: Build Bot <ci@example.com>
+To: me@example.com
+Subject: Build #482 passed
+Date: Mon, 02 Mar 2026 11:40:00 +0000
+Message-ID: <demo1@example.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+All 214 tests passed in 3 min 12 s.
+
+Branch: main
+
+From tomas@example.com Tue Mar 03 08:05:00 2026
+X-Gmail-Labels: Inbox,Work
+From: Tomas Berg <tomas@example.com>
+To: me@example.com
+Subject: Invoice for February
+Date: Tue, 03 Mar 2026 08:05:00 +0000
+Message-ID: <demo2@example.com>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="BOUNDARY2"
+
+--BOUNDARY2
+Content-Type: text/plain; charset=utf-8
+
+Hello,
+
+please find the February invoice attached.
+
+Best,
+Tomas
+--BOUNDARY2
+Content-Type: application/octet-stream; name="invoice-2026-02.pdf"
+Content-Disposition: attachment; filename="invoice-2026-02.pdf"
+Content-Transfer-Encoding: base64
+
+JVBERi0xLjQKJSBkZW1vIGZpbGUK
+--BOUNDARY2--
+
+From booking@example.com Wed Mar 04 18:22:00 2026
+X-Gmail-Labels: Inbox,Travel,Starred
+From: Example Travel <booking@example.com>
+To: me@example.com
+Subject: Your trip to Lisbon is confirmed
+Date: Wed, 04 Mar 2026 18:22:00 +0000
+Message-ID: <demo3@example.com>
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+
+<h2 style='color:#1c7ed6'>Booking confirmed</h2><p>Flight <b>PR 1234</b>, 14 April, Prague &rarr; Lisbon.</p><p>Hotel: 3 nights, breakfast included.</p>
+
+From lena@example.com Fri Mar 06 21:10:00 2026
+X-Gmail-Labels: Inbox,Personal
+From: Lena Park <lena@example.com>
+To: me@example.com
+Subject: Photos from the weekend
+Date: Fri, 06 Mar 2026 21:10:00 +0000
+Message-ID: <demo4@example.com>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="BOUNDARY4"
+
+--BOUNDARY4
+Content-Type: text/plain; charset=utf-8
+
+Here are a few photos from Saturday. The view from the hill was great!
+--BOUNDARY4
+Content-Type: application/octet-stream; name="hill.jpg"
+Content-Disposition: attachment; filename="hill.jpg"
+Content-Transfer-Encoding: base64
+
+ZGVtbw==
+--BOUNDARY4--
+
+From me@example.com Mon Mar 02 10:01:00 2026
+X-Gmail-Labels: Sent
+From: Me <me@example.com>
+To: anna@example.com
+Subject: Re: Project kickoff on Monday
+Date: Mon, 02 Mar 2026 10:01:00 +0000
+Message-ID: <demo5@example.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Works for me, see you then.
+
+From news@example.com Sat Mar 07 07:00:00 2026
+X-Gmail-Labels: Category Promotions
+From: Newsletter <news@example.com>
+To: me@example.com
+Subject: This week in TypeScript
+Date: Sat, 07 Mar 2026 07:00:00 +0000
+Message-ID: <demo6@example.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Five things that changed this week: ...
+
+From anna@example.com Mon Mar 09 14:30:00 2026
+X-Gmail-Labels: Inbox,Work
+From: Anna Novak <anna@example.com>
+To: me@example.com
+Subject: Notes from the kickoff
+Date: Mon, 09 Mar 2026 14:30:00 +0000
+Message-ID: <demo7@example.com>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="BOUNDARY7"
+
+--BOUNDARY7
+Content-Type: text/plain; charset=utf-8
+
+Summary:
+- scope agreed
+- weekly demo on Fridays
+- next review in two weeks
+--BOUNDARY7
+Content-Type: application/octet-stream; name="kickoff-notes.txt"
+Content-Disposition: attachment; filename="kickoff-notes.txt"
+Content-Transfer-Encoding: base64
+
+U2NvcGUgYWdyZWVkLgpXZWVrbHkgZGVtbyBvbiBGcmlkYXlzLgo=
+--BOUNDARY7--
+
+From calendar@example.com Tue Mar 10 08:00:00 2026
+X-Gmail-Labels: Inbox
+From: Calendar <calendar@example.com>
+To: me@example.com
+Subject: Reminder: dentist at 15:00
+Date: Tue, 10 Mar 2026 08:00:00 +0000
+Message-ID: <demo8@example.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+This is a reminder for your appointment today at 15:00.
+
+From tomas@example.com Wed Mar 11 16:45:00 2026
+X-Gmail-Labels: Drafts
+From: Tomas Berg <tomas@example.com>
+To: me@example.com
+Subject: Draft: contract renewal
+Date: Wed, 11 Mar 2026 16:45:00 +0000
+Message-ID: <demo9@example.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Draft text for the renewal, to be finished.
+
+From no-reply@example.com Thu Mar 12 06:30:00 2026
+X-Gmail-Labels: Inbox,Updates
+From: Bank <no-reply@example.com>
+To: me@example.com
+Subject: Your monthly statement is ready
+Date: Thu, 12 Mar 2026 06:30:00 +0000
+Message-ID: <demo10@example.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Your statement for February is available in online banking.
+
+From lena@example.com Fri Mar 13 12:12:00 2026
+X-Gmail-Labels: Inbox,Personal,Starred
+From: Lena Park <lena@example.com>
+To: me@example.com
+Subject: Dinner on Friday?
+Date: Fri, 13 Mar 2026 12:12:00 +0000
+Message-ID: <demo11@example.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Are you free on Friday evening? There's a new place near the river.
