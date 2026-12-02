@@ -1,7 +1,7 @@
 {
   "name": "mbox-viewer",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Desktop viewer for .mbox email backups with filters and full-text search",
   "author": "mike-le <iam@mike-le.info>",
   "type": "module",
@@ -14,7 +14,8 @@
     "lint": "eslint .",
     "preview": "vite preview",
     "typecheck": "tsc -b --noEmit",
-    "format": "prettier --write ."
+    "format": "prettier --write .",
+    "icon": "electron scripts/make-icon.mjs"
   },
   "build": {
     "appId": "com.mike.mboxviewer",

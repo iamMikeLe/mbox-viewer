@@ -23,7 +23,7 @@ them into a mail client. Open the file, and the messages show in a Gmail-like la
 ## Download
 
 Signed and notarized macOS builds are on the [Releases page](https://github.com/iamMikeLe/mbox-viewer/releases/latest):
-`Mbox-Viewer-0.1.0-arm64.dmg` for Apple Silicon, `Mbox-Viewer-0.1.0-x64.dmg` for Intel.
+`Mbox-Viewer-0.1.1-arm64.dmg` for Apple Silicon, `Mbox-Viewer-0.1.1-x64.dmg` for Intel.
 
 ## Try it
 
