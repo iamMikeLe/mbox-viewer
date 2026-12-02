@@ -5,3 +5,7 @@ release
 .vite
 *.tsbuildinfo
 .eslintcache
+
+# Claude Code
+.claude/worktrees/
+.claude/settings.local.json
